@@ -1,13 +1,14 @@
 {
   "pastas": {
     "Imagens": [".jpg", ".jpeg", ".png", ".gif", ".webp"],
-    "Documentos": [".pdf", ".docx", ".txt", ".md"],
-    "Planilhas": [".xlsx", ".ods"],
+    "Documentos": [".pdf", ".docx", ".txt", ".md", ".odt"],
+    "Planilhas": [".xlsx", ".ods", ".csv"],
     "Codigo": [".py", ".js", ".html", ".css", ".json"],
     "Videos": [".mp4", ".mkv", ".mov"],
     "Compactados": [".zip", ".rar", ".7z"],
     "Audio": [".mp3", ".wav", ".flac"],
-    "Apresentacoes": [".pptx", ".key", ".odp"]
+    "Apresentacoes": [".pptx", ".key", ".odp"],
+    "executaveis": [".exe", ".bat", ".sh"]
   },
   "pasta_outros": "Outros",
   "padrao_nome": "{data}_{nome_original}"
