@@ -1,0 +1,14 @@
+{
+  "pastas": {
+    "Imagens": [".jpg", ".jpeg", ".png", ".gif", ".webp"],
+    "Documentos": [".pdf", ".docx", ".txt", ".md"],
+    "Planilhas": [".xlsx", ".ods"],
+    "Codigo": [".py", ".js", ".html", ".css", ".json"],
+    "Videos": [".mp4", ".mkv", ".mov"],
+    "Compactados": [".zip", ".rar", ".7z"],
+    "Audio": [".mp3", ".wav", ".flac"],
+    "Apresentacoes": [".pptx", ".key", ".odp"]
+  },
+  "pasta_outros": "Outros",
+  "padrao_nome": "{data}_{nome_original}"
+}
