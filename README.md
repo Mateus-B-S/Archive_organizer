@@ -22,10 +22,10 @@
 <br><a id="tecnologias">#__Tecnologias__</a>
 
 ##__Principal: Python__
-  -**argparse**: Analisa os parâmetros mandado junto com a execução (melhor explicado depois)
-  -**shutil**: responsável por mover os arquivos diretamente
-  -**csv**: Arquivo automaticamente escrito quando se faz alguma mudança no diretório dos arquivos. Diz qual arquivo foi movido, para onde e quando.
-  -**collections**: Ajuda a construir uma espécie de relatório após a execução, te dizendo quantos arquivos existem em cada nova pasta
+  - **argparse**: Analisa os parâmetros mandado junto com a execução (melhor explicado depois)
+  * **shutil**: responsável por mover os arquivos diretamente
+  * **csv**: Arquivo automaticamente escrito quando se faz alguma mudança no diretório dos arquivos. Diz qual arquivo foi movido, para onde e quando.
+  * **collections**: Ajuda a construir uma espécie de relatório após a execução, te dizendo quantos arquivos existem em cada nova pasta
 
   <a id="como-usar">#__Como usar__</a>
 
