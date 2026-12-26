@@ -13,7 +13,7 @@
 <a id="sobre">#__Sobre__</a>
 <p>Com base em bibliotecas nativas do python, pensadas para automação, esse projeto é uma breve apresentação 
   do poder de algo tão simples quanto uma organização bem feita. A ideia é simples: </p> 
-1. Analisa os documentos da pasta solicitada para organizar  <br>
+1. Analisa os documentos da pasta solicitada para organizar
 2. Compara com as extensões previamente configuradas (na versão padrão, pelo arquivo "config.json"  
 3. Envia cada arquivo a sua respectiva pasta (conforme também a configuração) 
 4. Registra tudo num arquivo .csv ("register.csv")
